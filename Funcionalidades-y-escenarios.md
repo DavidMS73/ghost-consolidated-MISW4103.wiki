@@ -17,18 +17,18 @@
 | ID2           | Crear un post          |             |
 | ID3           | Crear un post          |             |
 | ID4           | Crear un post          |             |
-| ID5           | Crear un post          |             |
+| ID5           | Crear una página       |             |
 | ID6           | Crear una página       |             |
-| ID7           | Crear un tag           |             |
-| ID8           | Crear un miembro       |             |
-| ID9           | Crear un miembro       |             |
-| ID10          | Crear vista de posts   |             |
-| ID11          | Crear vista de posts   |             |
-| ID12          | Crear vista de posts   |             |
-| ID13          | Crear vista de posts   |             |
-| ID14          | Crear vista de posts   |             |
-| ID15          | Crear vista de posts   |             |
-| ID16          | Crear vista de posts   |             |
+| ID7           | Crear una página       |             |
+| ID8           | Crear una página       |             |
+| ID9           | Crear un tag           |             |
+| ID10          | Crear un tag           |             |
+| ID11          | Crear un tag           |             |
+| ID12          | Crear un tag           |             |
+| ID13          | Crear un miembro       |             |
+| ID14          | Crear un miembro       |             |
+| ID15          | Crear un miembro       |             |
+| ID16          | Crear un miembro       |             |
 | ID17          | Crear vista de posts   |             |
 | ID18          | Crear vista de posts   |             |
 | ID19          | Crear vista de posts   |             |
