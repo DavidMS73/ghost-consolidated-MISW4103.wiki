@@ -15,21 +15,21 @@
 |---------------|------------------------|-------------|
 | ID1           | Crear un post          | Crear un post para ser publicado más tarde            |
 | ID2           | Crear un post          | Crear un post para ser publicado inmediatamente            |
-| ID3           | Crear un post          | Crear un post con imagen                       |
-| ID4           | Crear un post          | Crear un post sin título            |
+| ID3           | Crear un post          | Crear un post con imagen adjunta                      |
+| ID4           | Crear un post          | Crear un post sin título        |
 | ID5           | Crear una página       | Crear una página, darle al botón de preview y luego ser publicada            |
-| ID6           | Crear una página       | Crear una página satisfactoriamente y publicarla                             |
-| ID7           | Crear una página       |             |
-| ID8           | Crear una página       |             |
+| ID6           | Crear una página       | Crear una página con sólo título y texto en el cuerpo satisfactoriamente y publicarla      |
+| ID7           | Crear una página       | Crear una página con una imagen adjunta           |
+| ID8           | Crear una página       | Crear una página con un audio adjunto         |
 | ID9           | Crear un tag           | Crear un tag modificando su slug con caracteres especiales                   |
 | ID10          | Crear un tag           | Crear un tag con nombre existente            |
 | ID11          | Crear un tag           | Crear un tag satisfactoriamente                                              |
 | ID12          | Crear un tag           | Crear tag con metadata            |
 | ID13          | Crear un miembro       | Crear miembro a través de interfaz            |
-| ID14          | Crear un miembro       |             |
-| ID15          | Crear un miembro       |             |
-| ID16          | Crear un miembro       |             |
-| ID17          | Crear vista de posts   | Vista creada se despliega cuando se le asigna un nombre           |
-| ID18          | Crear vista de posts   |             |
-| ID19          | Crear vista de posts   |             |
-| ID20          | Crear vista de posts   |             |
+| ID14          | Crear un miembro       | Crear miembro sin correo            |
+| ID15          | Crear un miembro       | La imagen del miembro debería tener las iniciales del primer y último nombre            |
+| ID16          | Crear un miembro       | Si el miembro tiene un sólo nombre la imagen debería tener una sola inicial            |
+| ID17          | Crear vista de posts   | Vista creada se despliega cuando se le asigna un nombre y se hace click en guardar          |
+| ID18          | Crear vista de posts   | Al intentar crear una vista sin un nombre se muestra un mensaje de error           |
+| ID19          | Crear vista de posts   | Al presionar el botón "cancel" se cierra el modal de creación de vista            |
+| ID20          | Crear vista de posts   | El botón de crear vista se muestra al seleccionar el filtro "public" dentro del desplegable "all access"   |
