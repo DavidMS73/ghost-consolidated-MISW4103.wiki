@@ -25,8 +25,8 @@
 | ID10          | Crear un tag           | Crear un tag con nombre existente            |
 | ID11          | Crear un tag           | Crear un tag con un nombre satisfactoriamente                                              |
 | ID12          | Crear un tag           | Crear tag con metadata            |
-| ID13          | Crear un miembro       | Crear miembro a través de interfaz            |
-| ID14          | Crear un miembro       | Crear miembro sin correo            |
+| ID13          | Crear un miembro       | Crear miembro con un correo válido se crea satisfactoriamente         |
+| ID14          | Crear un miembro       | Crear miembro sin correo muestra un mensaje de error           |
 | ID15          | Crear un miembro       | La imagen del miembro debería tener las iniciales del primer y último nombre            |
 | ID16          | Crear un miembro       | Si el miembro tiene un sólo nombre la imagen debería tener una sola inicial            |
 | ID17          | Crear vista de posts   | Vista creada se despliega cuando se le asigna un nombre y se hace click en guardar          |
