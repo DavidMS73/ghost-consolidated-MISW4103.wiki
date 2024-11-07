@@ -23,7 +23,7 @@
 | ID8           | Crear una página       | Crear una página con un audio adjunto         |
 | ID9           | Crear un tag           | Crear un tag modificando su slug con caracteres especiales                   |
 | ID10          | Crear un tag           | Crear un tag con nombre existente            |
-| ID11          | Crear un tag           | Crear un tag satisfactoriamente                                              |
+| ID11          | Crear un tag           | Crear un tag con un nombre satisfactoriamente                                              |
 | ID12          | Crear un tag           | Crear tag con metadata            |
 | ID13          | Crear un miembro       | Crear miembro a través de interfaz            |
 | ID14          | Crear un miembro       | Crear miembro sin correo            |
