@@ -16,7 +16,7 @@
 | ID1           | Crear un post          | Crear un post para ser publicado más tarde            |
 | ID2           | Crear un post          | Crear un post para ser publicado inmediatamente            |
 | ID3           | Crear un post          | Crear un post con imagen adjunta                      |
-| ID4           | Crear un post          | Crear un post sin título        |
+| ID4           | Crear un post          | Al crear un post sin escribir un título ni cuerpo de post no se muestra el botón de publicar      |
 | ID5           | Crear una página       | Crear una página, darle al botón de preview y luego ser publicada            |
 | ID6           | Crear una página       | Crear una página con sólo título y texto en el cuerpo satisfactoriamente y publicarla      |
 | ID7           | Crear una página       | Crear una página con una imagen adjunta           |
