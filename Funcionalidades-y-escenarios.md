@@ -13,23 +13,23 @@
 
 | Identificador | Funcionalidad asociada | Descripción |
 |---------------|------------------------|-------------|
-| ID1           | Crear un post          |             |
-| ID2           | Crear un post          |             |
-| ID3           | Crear un post          |             |
-| ID4           | Crear un post          |             |
-| ID5           | Crear una página       |             |
-| ID6           | Crear una página       |             |
+| ID1           | Crear un post          | Crear un post para ser publicado más tarde            |
+| ID2           | Crear un post          | Crear un post para ser publicado inmediatamente            |
+| ID3           | Crear un post          | Crear un post con imagen                       |
+| ID4           | Crear un post          | Crear un post sin título            |
+| ID5           | Crear una página       | Crear una página, darle al botón de preview y luego ser publicada            |
+| ID6           | Crear una página       | Crear una página satisfactoriamente y publicarla                             |
 | ID7           | Crear una página       |             |
 | ID8           | Crear una página       |             |
-| ID9           | Crear un tag           |             |
-| ID10          | Crear un tag           |             |
-| ID11          | Crear un tag           |             |
-| ID12          | Crear un tag           |             |
-| ID13          | Crear un miembro       |             |
+| ID9           | Crear un tag           | Crear un tag modificando su slug con caracteres especiales                   |
+| ID10          | Crear un tag           | Crear un tag con nombre existente            |
+| ID11          | Crear un tag           | Crear un tag satisfactoriamente                                              |
+| ID12          | Crear un tag           | Crear tag con metadata            |
+| ID13          | Crear un miembro       | Crear miembro a través de interfaz            |
 | ID14          | Crear un miembro       |             |
 | ID15          | Crear un miembro       |             |
 | ID16          | Crear un miembro       |             |
-| ID17          | Crear vista de posts   |             |
+| ID17          | Crear vista de posts   | Vista creada se despliega cuando se le asigna un nombre           |
 | ID18          | Crear vista de posts   |             |
 | ID19          | Crear vista de posts   |             |
 | ID20          | Crear vista de posts   |             |
