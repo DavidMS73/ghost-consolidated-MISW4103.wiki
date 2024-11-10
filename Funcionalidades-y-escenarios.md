@@ -16,7 +16,7 @@
 | E001          | Crear un post          | Crear un post para ser publicado más tarde            |
 | E002          | Crear un post          | Crear un post para ser publicado inmediatamente            |
 | E003           | Crear un post          | Crear un post con imagen destacada adjunta                      |
-| E004           | Crear un post          | Al crear un post sin escribir un título ni cuerpo de post no se muestra el botón de publicar      |
+| E004           | Crear un post          | Al crear un post sin escribir un título pero si cuerpo de post y se publica, se muestra (Untitled) |
 | E005           | Crear una página       | Crear una página, darle al botón de preview y luego ser publicada            |
 | E006           | Crear una página       | Crear una página con sólo título y texto en el cuerpo satisfactoriamente y publicarla      |
 | E007           | Crear una página       | Crear una página con una imagen adjunta           |
