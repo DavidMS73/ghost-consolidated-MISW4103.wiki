@@ -1,7 +1,7 @@
 # Pros
 
 - Permite la ejecución de uno o varios test en específico mediante el uso de tags
-- Vasta documentación sobre el uso de ambas herramientas
+- Vasta documentación para el uso de Cucumber y Puppeteer
 - Mayor customización sobre las pruebas a realizar que Kraken
 - Existen más opciones de ejecución de las pruebas que Kraken
 
