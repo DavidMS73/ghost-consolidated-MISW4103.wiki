@@ -11,3 +11,4 @@
 - No permite correr varios tests a la vez sin workarounds
 - Si solo se va a hacer testing web de todas formas se requieren utilidades de mobile como ADB
 - Por detrás se usa WebdriverIO, por lo que sí o sí se debe usar esta herramienta para la automatización del navegador
+- Falta de documentación de las capacidades del driver que se usa por detrás
