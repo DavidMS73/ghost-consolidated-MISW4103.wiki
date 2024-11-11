@@ -4,3 +4,4 @@
 
 [Pros y contras Kraken](https://github.com/DavidMS73/ghost-consolidated-MISW4103/wiki/Pros-y-contras-Kraken)
 
+[Pros y contras Puppeteer](https://github.com/DavidMS73/ghost-consolidated-MISW4103/wiki/Pros-y-contras-Cucumber%E2%80%90Puppeteer)
