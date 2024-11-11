@@ -4,6 +4,7 @@
 - Vasta documentación para el uso de Cucumber y Puppeteer
 - Mayor customización sobre las pruebas a realizar que Kraken
 - Existen más opciones de ejecución de las pruebas que Kraken
+- Tiene una función para esperar a que un selector esté presente en la pantalla, por lo que no se le debe quemar tiempo de espera
 
 # Contras
 
