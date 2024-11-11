@@ -8,6 +8,6 @@
 # Contras
 
 - No existe forma de correr un test en específico sin tener que hacer workarounds
-- No permite correr varios tests a la vez
+- No permite correr varios tests a la vez sin workarounds
 - Si solo se va a hacer testing web de todas formas se requieren utilidades de mobile como ADB
 - Por detrás se usa WebdriverIO, por lo que sí o sí se debe usar esta herramienta para la automatización del navegador
