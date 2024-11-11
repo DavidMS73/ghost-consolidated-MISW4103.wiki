@@ -2,6 +2,7 @@
 
 - Integración con Faker directamente en los archivos .feature
 - Permite hacer uso de signaling para escenarios de prueba con varios usuarios
+- Brinda versatilidad al poder eligir entre diferentes navegadores para las pruebas como Chrome y Edge
 
 # Contras
 
