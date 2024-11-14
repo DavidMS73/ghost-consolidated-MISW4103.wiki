@@ -1,6 +1,6 @@
 # Semana 6
 
-[Funcionalidades y escenarios](idk)
+[Funcionalidades y escenarios](Funcionalidades-y-escenarios-(Semana-5))
 
 # Semana 5
 
