@@ -15,9 +15,9 @@
 | ERV02          | Crear un post          | TODO                      |
 | ERV03          | Crear una página       | Crear una página con sólo título y texto en el cuerpo satisfactoriamente y publicarla            |
 | ERV04          | Crear una página       | Crear una página con título, texto en el cuerpo y una URL customizada y publicarla      |
-| ERV05          | Crear un tag           | Crear un tag modificando su slug con caracteres especiales                   |
-| ERV06          | Crear un tag           | Crear un tag con nombre existente            |
-| ERV07          | Crear un tag           | Crear un tag con un nombre satisfactoriamente                                              |
-| ERV08          | Crear vista de posts   | Vista creada se despliega cuando se le asigna un nombre y se hace click en guardar          |
-| ERV09          | Crear vista de posts   | Al intentar crear una vista sin un nombre se muestra un mensaje de error           |
-| ERV10          | Crear vista de posts   | Al presionar el botón "cancel" se cierra el modal de creación de vista            |
+| ERV05          | Crear un tag           | TODO                   |
+| ERV06          | Crear un tag           | TODO            |
+| ERV07          | Crear un tag           | TODO                                              |
+| ERV08          | Crear vista de posts   | TODO          |
+| ERV09          | Crear vista de posts   | TODO           |
+| ERV10          | Crear vista de posts   | TODO            |
