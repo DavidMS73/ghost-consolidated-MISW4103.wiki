@@ -15,9 +15,9 @@
 | ERV02          | Crear un post          | TODO                      |
 | ERV03          | Crear una página       | Crear una página con sólo título y texto en el cuerpo satisfactoriamente y publicarla            |
 | ERV04          | Crear una página       | Crear una página con título, texto en el cuerpo y una URL customizada y publicarla      |
-| ERV05          | Crear un tag           | TODO                   |
-| ERV06          | Crear un tag           | TODO            |
-| ERV07          | Crear un tag           | TODO                                              |
+| ERV05          | Crear un tag           | Crear un tag solo con un nombre |
+| ERV06          | Crear un tag           | Crear un tag solo con nombre y metadata |
+| ERV07          | Crear un tag           | Crear un tag modificando su slug con caracteres especiales |
 | ERV08          | Crear vista de posts   | TODO          |
 | ERV09          | Crear vista de posts   | TODO           |
 | ERV10          | Crear vista de posts   | TODO            |
