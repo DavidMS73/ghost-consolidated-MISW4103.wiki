@@ -18,7 +18,8 @@
 | E003           | Crear un post          | Crear un post con imagen destacada adjunta                      |
 | E004           | Crear un post          | Al crear un post sin escribir un título pero si cuerpo de post y se publica, se muestra (Untitled) |
 | E005           | Crear una página       | Crear una página, darle al botón de preview y luego ser publicada            |
-| E006           | Crear una página       | Crear una página con sólo título y texto en el cuerpo satisfactoriamente y publicarla      |
+| E006.1         | Crear una página       | Crear una página con sólo título y texto en el cuerpo satisfactoriamente y publicarla      |
+| E006.2         | Crear una página       | Crear una página con título, texto en el cuerpo y una URL customizada y publicarla      |
 | E007           | Crear una página       | Crear una página con una imagen adjunta           |
 | E008           | Crear una página       | Crear una página con un audio adjunto         |
 | E009           | Crear un tag           | Crear un tag modificando su slug con caracteres especiales                   |
