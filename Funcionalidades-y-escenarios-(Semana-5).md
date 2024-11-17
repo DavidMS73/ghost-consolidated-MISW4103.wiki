@@ -18,8 +18,7 @@
 | E003           | Crear un post          | Crear un post con imagen destacada adjunta                      |
 | E004           | Crear un post          | Al crear un post sin escribir un título pero si cuerpo de post y se publica, se muestra (Untitled) |
 | E005           | Crear una página       | Crear una página, darle al botón de preview y luego ser publicada            |
-| E0061         | Crear una página       | Crear una página con sólo título y texto en el cuerpo satisfactoriamente y publicarla      |
-| E0062         | Crear una página       | Crear una página con título, texto en el cuerpo y una URL customizada y publicarla      |
+| E006          | Crear una página       | Crear una página con sólo título y texto en el cuerpo satisfactoriamente y publicarla      |
 | E007           | Crear una página       | Crear una página con una imagen adjunta           |
 | E008           | Crear una página       | Crear una página con un audio adjunto         |
 | E009           | Crear un tag           | Crear un tag modificando su slug con caracteres especiales                   |
@@ -34,3 +33,4 @@
 | E018          | Crear vista de posts   | Al intentar crear una vista sin un nombre se muestra un mensaje de error           |
 | E019          | Crear vista de posts   | Al presionar el botón "cancel" se cierra el modal de creación de vista            |
 | E020          | Crear vista de posts   | El botón de crear vista se muestra al seleccionar el filtro "public" dentro del desplegable "all access"   |
+| E021         | Crear una página       | Crear una página con título, texto en el cuerpo y una URL customizada y publicarla      |
