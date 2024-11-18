@@ -1,5 +1,6 @@
 # Semana 7
 [Funcionalidades y escenarios](Funcionalidades-y-escenarios-(Semana-7))
+[Incidencias](https://github.com/DavidMS73/ghost-consolidated-MISW4103/issues)
 
 # Semana 6
 
