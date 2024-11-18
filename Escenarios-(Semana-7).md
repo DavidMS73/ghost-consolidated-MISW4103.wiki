@@ -11,6 +11,7 @@
 ## Estrategia de pruebas para creación de pages
 
 | Identificador | Estrategia             | Descripción                                                                                            |
+|---------------|------------------------|--------------------------------------------------------------------------------------------------------|
 | E005          | Crear una página       | Crear una página, darle al botón de preview y luego ser publicada            |
 | E006          | Crear una página       | Crear una página con sólo título y texto en el cuerpo satisfactoriamente y publicarla      |
 | E007          | Crear una página       | Crear una página con una imagen adjunta           |
