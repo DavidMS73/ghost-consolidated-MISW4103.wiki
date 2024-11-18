@@ -3,7 +3,8 @@
 ## Pros
 
 - Tiempo de ejecución más corto a comparación de BackstopJS.
-- Mayor customización al poder ser usado dentro de scripts de JavaScript.
+- Mayor customización de las comparaciones entre imágenes.
+- API simple de usar.
 
 ## Contras
 
