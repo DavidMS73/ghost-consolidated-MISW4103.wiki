@@ -12,6 +12,8 @@
 
 [Incidencias](https://github.com/DavidMS73/ghost-consolidated-MISW4103/issues) - Identificadas con VRT
 
+[Video](https://www.youtube.com/watch?v=ZlvOY1JLH2E)
+
 # Semana 5
 
 [Funcionalidades y escenarios](Funcionalidades-y-escenarios-(Semana-5))
@@ -19,3 +21,5 @@
 [Pros y contras Kraken](https://github.com/DavidMS73/ghost-consolidated-MISW4103/wiki/Pros-y-contras-Kraken)
 
 [Pros y contras Puppeteer-Cucumber](https://github.com/DavidMS73/ghost-consolidated-MISW4103/wiki/Pros-y-contras-Cucumber%E2%80%90Puppeteer)
+
+# Semana 7
