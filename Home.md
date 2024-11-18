@@ -8,6 +8,8 @@
 
 [Estrategia de pruebas (Presupuesto 1)](https://uniandes-my.sharepoint.com/:w:/g/personal/ne_cardenas_uniandes_edu_co/EV5M2H-kObpBvwDaEVeoIuYBWdHKjqJJiAZMbC5wqNWDDg?e=6NnmWY)
 
+[Estrategia de pruebas (Presupuesto 2)](https://uniandes-my.sharepoint.com/:w:/g/personal/af_donoso_uniandes_edu_co/EfU9rt0yYmdIjvYwS__UlGcBSEgb0v-W7AmBznTqUubYMw?e=1Zi6Ir)
+
 [Incidencias](https://github.com/DavidMS73/ghost-consolidated-MISW4103/issues) - Identificadas con VRT
 
 # Semana 5
