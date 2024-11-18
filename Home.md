@@ -1,3 +1,6 @@
+# Semana 7
+[Funcionalidades y escenarios](Funcionalidades-y-escenarios-(Semana-7))
+
 # Semana 6
 
 [Funcionalidades y escenarios](Funcionalidades-y-escenarios-(Semana-6))
@@ -21,5 +24,3 @@
 [Pros y contras Kraken](https://github.com/DavidMS73/ghost-consolidated-MISW4103/wiki/Pros-y-contras-Kraken)
 
 [Pros y contras Puppeteer-Cucumber](https://github.com/DavidMS73/ghost-consolidated-MISW4103/wiki/Pros-y-contras-Cucumber%E2%80%90Puppeteer)
-
-# Semana 7
