@@ -2,6 +2,8 @@
 
 [Funcionalidades y escenarios](Funcionalidades-y-escenarios-(Semana-6))
 
+[Pros y contras BackstopJS](Pros-y-contras-BackstopJS)
+
 [Estrategia de pruebas (Presupuesto 1)](https://uniandes-my.sharepoint.com/:w:/g/personal/ne_cardenas_uniandes_edu_co/EV5M2H-kObpBvwDaEVeoIuYBWdHKjqJJiAZMbC5wqNWDDg?e=6NnmWY)
 
 # Semana 5
