@@ -1,5 +1,6 @@
 # Semana 7
 [Descripción estrategias](Descripci%C3%B3n-estrategias-Semana-7)
+
 [Escenarios](Escenarios-(Semana-7))
 
 [Incidencias](https://github.com/DavidMS73/ghost-consolidated-MISW4103/issues)
