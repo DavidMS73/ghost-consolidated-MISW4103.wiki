@@ -36,9 +36,9 @@
 | EPA07_1       | Pool de datos a Priori | Crear una página con título y texto en el cuerpo para sólo miembros pagos                                          |
 | EPA07_2       | Pool de datos pseudo aleatorio dinámico | Crear una página con título y texto en el cuerpo para sólo miembros pagos                         |
 | EPA07_3       | Escenario aleatorio | Crear una página con título y texto en el cuerpo para sólo miembros pagos                                             |
-| EPA08_1       | Pool de datos a Priori | Crear una página con título, texto y excerpt                                          |
-| EPA08_2       | Pool de datos pseudo aleatorio dinámico | Crear una página con título, texto y excerpt                         |
-| EPA08_3       | Escenario aleatorio | Crear una página con título, texto y excerpt                                             |
+| EPA08_1       | Pool de datos a Priori | Crear una página con título, texto en el cuerpo y excerpt                                          |
+| EPA08_2       | Pool de datos pseudo aleatorio dinámico | Crear una página con título, texto en el cuerpo y excerpt                         |
+| EPA08_3       | Escenario aleatorio | Crear una página con título, texto en el cuerpo y excerpt                                             |
 | EPA09_1       | Pool de datos a Priori | Crear una página con título y texto en el cuerpo escondiendo el título y la imagen desctacada    |
 | EPA09_2       | Pool de datos pseudo aleatorio dinámico | Crear una página con título y texto en el cuerpo escondiendo el título y la imagen desctacada  |
 | EPA09_3       | Escenario aleatorio | Crear una página con título y texto en el cuerpo escondiendo el título y la imagen desctacada    |
