@@ -16,10 +16,35 @@
 | Identificador | Estrategia             | Descripción                                                                                               |
 |---------------|------------------------|-----------------------------------------------------------------------------------------------------------|
 | EPA01_1       | Pool de datos a Priori | Crear una página, darle al botón de preview y luego ser publicada                                         |
-| EPA02_1       | Pool de datos a Priori | Crear una página con sólo título y texto en el cuerpo satisfactoriamente y publicarla                     |
-| EPA03_1       | Pool de datos a Priori | Crear una página con una imagen adjunta                                                                   |
-| EPA04_1       | Pool de datos a Priori | Crear una página con un audio adjunto                                                                     |
-| EPA05_1       | Pool de datos a Priori | Crear una página con título, texto en el cuerpo y una URL customizada y publicarla                        |
+| EPA01_2       | Pool de datos pseudo aleatorio dinámico | Crear una página, darle al botón de preview y luego ser publicada                        |
+| EPA01_3       | Escenario aleatorio | Crear una página, darle al botón de preview y luego ser publicada                                            |
+| EPA02_1       | Pool de datos a Priori | Crear una página con sólo título y texto en el cuerpo satisfactoriamente y publicarla                                          |
+| EPA02_2       | Pool de datos pseudo aleatorio dinámico | Crear una página con sólo título y texto en el cuerpo satisfactoriamente y publicarla                         |
+| EPA02_3       | Escenario aleatorio | Crear una página con sólo título y texto en el cuerpo satisfactoriamente y publicarla                                             |
+| EPA03_1       | Pool de datos a Priori | Crear una página con una imagen adjunta                                          |
+| EPA03_2       | Pool de datos pseudo aleatorio dinámico | Crear una página con una imagen adjunta                         |
+| EPA03_3       | Escenario aleatorio | Crear una página con una imagen adjunta                                             |
+| EPA04_1       | Pool de datos a Priori | Crear una página con un audio adjunto                                          |
+| EPA04_2       | Pool de datos pseudo aleatorio dinámico | Crear una página con un audio adjunto                         |
+| EPA04_3       | Escenario aleatorio | Crear una página con un audio adjunto                                             |
+| EPA05_1       | Pool de datos a Priori | Crear una página con título, texto en el cuerpo y una URL customizada y publicarla                                          |
+| EPA05_2       | Pool de datos pseudo aleatorio dinámico | Crear una página con título, texto en el cuerpo y una URL customizada y publicarla                         |
+| EPA05_3       | Escenario aleatorio | Crear una página con título, texto en el cuerpo y una URL customizada y publicarla                                             |
+| EPA06_1       | Pool de datos a Priori | Crear una página con título y texto en el cuerpo para sólo miembros                                          |
+| EPA06_2       | Pool de datos pseudo aleatorio dinámico | Crear una página con título y texto en el cuerpo para sólo miembros                         |
+| EPA06_3       | Escenario aleatorio | Crear una página con título y texto en el cuerpo para sólo miembros                                             |
+| EPA07_1       | Pool de datos a Priori | Crear una página con título y texto en el cuerpo para sólo miembros pagos                                          |
+| EPA07_2       | Pool de datos pseudo aleatorio dinámico | Crear una página con título y texto en el cuerpo para sólo miembros pagos                         |
+| EPA07_3       | Escenario aleatorio | Crear una página con título y texto en el cuerpo para sólo miembros pagos                                             |
+| EPA08_1       | Pool de datos a Priori | Crear una página con título, texto y excerpt                                          |
+| EPA08_2       | Pool de datos pseudo aleatorio dinámico | Crear una página con título, texto y excerpt                         |
+| EPA08_3       | Escenario aleatorio | Crear una página con título, texto y excerpt                                             |
+| EPA09_1       | Pool de datos a Priori | Crear una página con título y texto en el cuerpo escondiendo el título y la imagen desctacada    |
+| EPA09_2       | Pool de datos pseudo aleatorio dinámico | Crear una página con título y texto en el cuerpo escondiendo el título y la imagen desctacada  |
+| EPA09_3       | Escenario aleatorio | Crear una página con título y texto en el cuerpo escondiendo el título y la imagen desctacada    |
+| EPA10_1       | Pool de datos a Priori | Crear una página destacada    |
+| EPA10_2       | Pool de datos pseudo aleatorio dinámico | Crear una página destacada    |
+| EPA10_3       | Escenario aleatorio | Crear una página destacada    |
 
 ## Estrategia de pruebas para creación de tags
 | Identificador | Estrategia             | Descripción                                                                                               |
