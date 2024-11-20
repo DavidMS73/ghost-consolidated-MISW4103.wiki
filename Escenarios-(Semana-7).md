@@ -2,9 +2,9 @@
 
 | Identificador | Estrategia             | Descripción                                                                                               |
 |---------------|------------------------|-----------------------------------------------------------------------------------------------------------|
-| EPO01_1       | Pool de datos a Priori | Crear un post para ser publicado más tarde                                                                |
-| EPO01_2       | Pool pseudo aleatorio  | Crear un post para ser publicado más tarde                                                                |
-| EPO01_3       | Aleatorio              | Crear un post para ser publicado más tarde                                                                |
+| EPO01_1       | Pool de datos a Priori | Crear un post con título y descripción para ser publicado más tarde                                                                |
+| EPO01_2       | Pool pseudo aleatorio  | Crear un post con título y descripción para ser publicado más tarde                                                                |
+| EPO01_3       | Aleatorio              | Crear un post con título y descripción para ser publicado más tarde                                                                |
 | EPO02_1       | Pool de datos a Priori | Crear un post para ser publicado inmediatamente                                                           |
 | EPO02_2       | Pool de datos a Priori | Crear un post para ser publicado inmediatamente                                                           |
 | EPO03_1       | Pool de datos a Priori | Crear un post con imagen destacada adjunta                                                                |
