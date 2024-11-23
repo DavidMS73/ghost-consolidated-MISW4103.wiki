@@ -1,3 +1,5 @@
+Los escenarios se encuentran el siguiente archivo: [Escenarios Ghost - Semana 7](https://docs.google.com/spreadsheets/d/1AFROSoq_T1n5AiUdBT74QbDFyd_VPfsxFsHIyjm8p0M/edit?usp=sharing)
+
 ## Estrategia de pruebas para creación de posts
 
 
