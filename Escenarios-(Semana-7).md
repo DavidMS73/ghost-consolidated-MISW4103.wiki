@@ -1,5 +1,6 @@
 ## Estrategia de pruebas para creación de posts
 
+
 | Identificador | Estrategia             | Descripción                                                                                               |
 |---------------|------------------------|-----------------------------------------------------------------------------------------------------------|
 | EPO01_1       | Pool de datos a Priori | Crear un post con título y descripción para ser publicado más tarde                                                                |
