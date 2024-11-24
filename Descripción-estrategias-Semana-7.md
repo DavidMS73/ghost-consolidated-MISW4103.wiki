@@ -2,11 +2,38 @@
 
 Para la ejecución de las pruebas nos apoyamos de diversas librerías con el fin de obtener los datos necesarios. Entre ellas está Faker, la cual nos ayudaba a generar distintos datos como párrafos, nombres, sentencias, caracteres alfanuméricos, etc. que no mantenían ninguna relación entre ellos. También se hizo uso de Axios para realizar peticiones HTTP a Mockaroo y obtener data para los escenarios pseudo-aleatorios dinámicos.
 
+## Aclaración del funcionamiento
+Antes de dar explicación a cada una de las estrategias, nos gustaría abordar el tema de la implementación para que no se generen confusiones y se entienda todo el proceso. 
+
+En diversos escenarios, encontrarás que están definidos como `Scenario Outline` y en la parte inferior los `Examples`. Sin embargo, es de aclarar que estos examples no ponen explícitamente la variable definida en el ejemplo (es decir no son a-priori), sino que su finalidad es ejecutar una función según la estrategia. Para mayor claridad se presenta el siguiente caso de EPO01 - Create a post with title and description to be published later.
+
+<img src="https://github.com/user-attachments/assets/2730aa3a-ba79-45d5-aac2-d34b9c6cfc90" alt="drawing" width="700"/>
+
+### Caso a-piori
+
+En este caso, se puede observar que el primer example **(a_priori)** es
+```
+| {a_priori(post-tuple1_title)}  | {a_priori(post-tuple1_description)}  |
+```
+En este caso, al llamarse el paso `I fill post title with "<title>"`
+
+<img src="https://github.com/user-attachments/assets/839d2e30-db66-45dc-813e-b7201774482d" alt="drawing" width="500"/>
+
+Se llama primero la función `dataProcessor`, en donde al darse cuenta que se le pasó  **(a_priori)**, como se ve en la siguiente imagen
+
+<img src="https://github.com/user-attachments/assets/5c2cbf28-5e6d-4ab3-bd05-7d4671815b55" alt="drawing" width="500"/>
+
+Se llaman los datos que están definidos en `scope.aPrioriDataPool` según el grupo definido, la tupla definida y el atributo dado. Para nuestro caso y step de ejemplo `{a_priori(post-tuple1_title)}`, se elegiría en el json `post.tuple1.title`, la cual corresponde a la imagen presentada a continuación. Es de aclarar que todos siguen el formato `a_priori([grupo]-[tupla]_[atributo])`.
+
+<img src="https://github.com/user-attachments/assets/23bcd25a-3f00-4cf2-b4bb-151c7b30f132" alt="drawing" width="500"/>
+
+
 ## Estrategias Pool de Datos
 
 ### Pool de datos a priori
 La estrategia de pool de datos a priori se basa en usar un conjunto de datos ya predefinido y conocido para los escenarios. En nuestro proyecto de pruebas esta estrategia se implementa usando datos específicos que se encuentran en el archivo `a_priori.json` (ghost-consolidated-MISW4103/DataValidation/Puppeteer-Cucumber/data_pools/a_priori.json). En este archivo se encuentran datos específicos y controlados para los escenarios que se usan para validar diversas funcionalidades del sistema de manera predecible.
 
 ### Pool de datos (pseudo) aleatorio dinámico
+Poner que se debe descomentar la función de mockaroo
 
 ### Aleatorio
