@@ -35,6 +35,28 @@ La carga de esta información que viene del JSON (`a_priori.json`) está en el `
 
 <img src="https://github.com/user-attachments/assets/a787aa58-de41-431e-a69c-2d745f662a8d" alt="drawing" width="500"/>
 
+### Caso pseudo-aleatorio dinámico
+
+Se puede observar que el segundo example es
+```
+| {pseudo_aleatorio(post-title)} | {pseudo_aleatorio(post-description)} |
+```
+En este caso, al llamarse el paso `I fill post title with "<title>"` se llama también la función `dataProcessor`, pero en este caso entrará en otro if como se ve a continuación
+
+<img src="https://github.com/user-attachments/assets/ddd76aa9-0257-4fd0-80d4-cbb877eca9a4" alt="drawing" width="500"/>
+
+Se llaman los datos que están definidos en `scope.pseudoAleatorioDataPool` según el grupo definido, la posición definida y el atributo dado. Para nuestro caso y step de ejemplo `{pseudo_aleatorio(post-title)}`, se elegiría el grupo `post`, en la posición vendría lo que esté guardado en `scope.actualPseudoAleatorioPosition` (es una posición aleatoria del conjunto de datos que viene de Mockaroo que se guarda antes de iniciar el test para usar la data en cada test con el mismo objeto [se hará más profundidad en esto más adelante]), y el atributo correspondiente (en este caso title). La data que se obtiene de Mockaroo es como la siguiente imagen
+
+
+<img src="https://github.com/user-attachments/assets/4e556fa5-5e5e-473e-8709-a630736cac0b" alt="drawing" width="700"/>
+
+Este mismo comportamiento se presentará para todos los examples que tengan `{pseudo_aleatorio(...)}`.
+
+_**Cómo se cargó la data**_
+
+La carga de esta información que viene del JSON (`a_priori.json`) está en el `hooks.js` en el `BeforeAll` como se ve en la siguiente imagen
+
+<img src="https://github.com/user-attachments/assets/a787aa58-de41-431e-a69c-2d745f662a8d" alt="drawing" width="500"/>
 
 
 ## Estrategias Pool de Datos
