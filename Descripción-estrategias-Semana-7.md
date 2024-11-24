@@ -11,7 +11,7 @@ En diversos escenarios, encontrarás que están definidos como `Scenario Outline
 
 ### Caso a-piori
 
-En este caso, se puede observar que el primer example **(a_priori)** es
+Se puede observar que el primer example es
 ```
 | {a_priori(post-tuple1_title)}  | {a_priori(post-tuple1_description)}  |
 ```
@@ -26,6 +26,15 @@ Se llama primero la función `dataProcessor`, en donde al darse cuenta que se le
 Se llaman los datos que están definidos en `scope.aPrioriDataPool` según el grupo definido, la tupla definida y el atributo dado. Para nuestro caso y step de ejemplo `{a_priori(post-tuple1_title)}`, se elegiría en el json `post.tuple1.title`, la cual corresponde a la imagen presentada a continuación. Es de aclarar que todos siguen el formato `a_priori([grupo]-[tupla]_[atributo])`.
 
 <img src="https://github.com/user-attachments/assets/23bcd25a-3f00-4cf2-b4bb-151c7b30f132" alt="drawing" width="500"/>
+
+Este mismo comportamiento se presentará para todos los examples que tengan `{a_priori(...)}`.
+
+_**Cómo se cargó la data**_
+
+La carga de esta información que viene del JSON (`a_priori.json`) está en el `hooks.js` en el `BeforeAll` como se ve en la siguiente imagen
+
+<img src="https://github.com/user-attachments/assets/a787aa58-de41-431e-a69c-2d745f662a8d" alt="drawing" width="500"/>
+
 
 
 ## Estrategias Pool de Datos
