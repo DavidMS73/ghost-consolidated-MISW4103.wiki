@@ -59,8 +59,25 @@ La carga de esta información viene directamente de Mockaroo, en el `hooks.js` e
 
 Lo anterior permite que cada vez que se vaya a iniciar un test se ponga primero las posiciones en `undefined`, posteriormente se carga la información de Mockaroo y por último del conjunto de datos obtenido se elige una posición aleatoria que se mantendrá a lo largo del test para mantener la consistencia de los datos (estén relacionados entre ellos), como se ve en la siguiente imagen
 
+### Caso aleatorio
 
+Se puede observar que el tercer example es
+```
+| {faker(alphanumeric)}          | {faker(paragraph)}                   |
+```
+En este caso, al llamarse el paso `I fill post title with "<title>"` se llama también la función `dataProcessor`, pero en este caso entrará en otro if como se ve a continuación
 
+<img src="https://github.com/user-attachments/assets/ecdbfef5-fac8-44c6-bb36-fdd048acedf0" alt="drawing" width="400"/>
+
+<img src="https://github.com/user-attachments/assets/bcac8338-44c8-4b17-8529-793d936d1f7f" alt="drawing" width="600"/>
+
+Los datos se dan según el tipo de dato requerido. Para nuestro caso y step de ejemplo `{faker(alphanumeric)}`, se elegiría de faker un string alfanumérico. En caso de que se le pasara `faker(internal_alphanumeric)` se pondría un # al inicio.
+
+Este mismo comportamiento se presentará para todos los examples que tengan `{faker(...)}`.
+
+_**Cómo se cargó la data**_
+
+La carga de esta información viene directamente de Faker, cada vez que se llame la función se hace un `faker.seed()` para obtener una semilla aleatoria.
 
 ## Estrategias Pool de Datos
 
