@@ -3,7 +3,7 @@
 
 [Escenarios](Escenarios-(Semana-7))
 
-[Incidencias](https://github.com/DavidMS73/ghost-consolidated-MISW4103/issues)
+[Incidencias](https://github.com/DavidMS73/ghost-consolidated-MISW4103/issues) - Identificadas con DV
 
 # Semana 6
 
