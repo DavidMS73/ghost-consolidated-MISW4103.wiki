@@ -97,7 +97,7 @@ Algunos de los esquemas configurados son:
 <img src="https://github.com/user-attachments/assets/045ac947-6f2a-4d92-b5a5-1c3660c50026" alt="drawing" width="600"/>
 
 
-<img src="https://github.com/user-attachments/assets/3978aa96-857d-48db-822c-3a513d1d386f" alt="drawing" width="600"/>
+<img src="https://github.com/user-attachments/assets/3978aa96-857d-48db-822c-3a513d1d386f" alt="drawing" width="900"/>
 
 Y las APIs creadas son:
 
