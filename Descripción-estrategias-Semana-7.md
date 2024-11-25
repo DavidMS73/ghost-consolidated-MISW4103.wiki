@@ -92,6 +92,16 @@ La estrategia de pool de datos a priori se basa en usar un conjunto de datos ya 
 
 ### Pool de datos (pseudo) aleatorio dinámico
 La estrategia de pool de datos pseudo-aleatorio dinámico se basa en crear un conjunto de datos pseudo-aleatorio que tienen una relación entre sí, e.g. un nombre, apellido y correo que al generarlos existe una relación entre los 3 (Andres, Donoso, andres.donoso@correo.com). En nuestro proyecto, creamos unos esquemas en Mockaroo que contienen la estructura de los objetos utilizados en los escenarios (e.g. Post, Tag, User, etc.). Luego hacemos una conexión al API de Mockaroo para poder generar los datos y utilizarlos en los escenarios que utilicen esta estrategia.
+Algunos de los esquemas configurados son:
+
+<img src="https://github.com/user-attachments/assets/045ac947-6f2a-4d92-b5a5-1c3660c50026" alt="drawing" width="600"/>
+
+
+<img src="https://github.com/user-attachments/assets/3978aa96-857d-48db-822c-3a513d1d386f" alt="drawing" width="600"/>
+
+Y las APIs creadas son:
+
+<img src="https://github.com/user-attachments/assets/616d3462-8a97-4eba-9dbc-b21ed57fd8af" alt="drawing" width="600"/>
 
 ### Aleatorio
 La estrategia aleatoria se basa en generar datos que no tienen ninguna relación entre sí (e.g. Nombre: Andres, País: Colombia, Ciudad: París). En nuestra estrategia utilizamos faker para los escenarios que utilizan esta estrategia.
