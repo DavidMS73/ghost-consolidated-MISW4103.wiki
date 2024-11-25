@@ -9,7 +9,7 @@ En diversos escenarios, encontrarás que están definidos como `Scenario Outline
 
 <img src="https://github.com/user-attachments/assets/2730aa3a-ba79-45d5-aac2-d34b9c6cfc90" alt="drawing" width="700"/>
 
-### Caso a-piori
+### Caso a-priori
 
 Se puede observar que el primer example es
 ```
