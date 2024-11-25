@@ -2,7 +2,7 @@
 
 Para la ejecución de las pruebas nos apoyamos de diversas librerías con el fin de obtener los datos necesarios. Entre ellas está Faker, la cual nos ayudaba a generar distintos datos como párrafos, nombres, sentencias, caracteres alfanuméricos, etc. que no mantenían ninguna relación entre ellos. También se hizo uso de Axios para realizar peticiones HTTP a Mockaroo y obtener data para los escenarios pseudo-aleatorios dinámicos.
 
-## Aclaración del funcionamiento
+## Aclaración del funcionamiento e integración
 Antes de dar explicación a cada una de las estrategias, nos gustaría abordar el tema de la implementación para que no se generen confusiones y se entienda todo el proceso. 
 
 En algunos casos encontrarás `Scenario`, los cuales corresponde a estrategia a priori, como se evidencia a continuación
