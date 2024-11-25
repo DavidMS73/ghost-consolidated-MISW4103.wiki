@@ -47,16 +47,19 @@ En este caso, al llamarse el paso `I fill post title with "<title>"` se llama ta
 
 Se llaman los datos que están definidos en `scope.pseudoAleatorioDataPool` según el grupo definido, la posición definida y el atributo dado. Para nuestro caso y step de ejemplo `{pseudo_aleatorio(post-title)}`, se elegiría el grupo `post`, en la posición vendría lo que esté guardado en `scope.actualPseudoAleatorioPosition` (es una posición aleatoria del conjunto de datos que viene de Mockaroo que se guarda antes de iniciar el test para usar la data en cada test con el mismo objeto [se hará más profundidad en esto más adelante]), y el atributo correspondiente (en este caso title). La data que se obtiene de Mockaroo es como la siguiente imagen
 
-
 <img src="https://github.com/user-attachments/assets/4e556fa5-5e5e-473e-8709-a630736cac0b" alt="drawing" width="700"/>
 
 Este mismo comportamiento se presentará para todos los examples que tengan `{pseudo_aleatorio(...)}`.
 
 _**Cómo se cargó la data**_
 
-La carga de esta información que viene del JSON (`a_priori.json`) está en el `hooks.js` en el `BeforeAll` como se ve en la siguiente imagen
+La carga de esta información viene directamente de Mockaroo, en el `hooks.js` en el `Before` se llama la función `pseudoAleatorioLoadInfoFromMockaroo()` como se ve en la siguiente imagen
 
-<img src="https://github.com/user-attachments/assets/a787aa58-de41-431e-a69c-2d745f662a8d" alt="drawing" width="500"/>
+<img src="https://github.com/user-attachments/assets/765362a8-e3b5-4b38-be8c-f2d0ee588235" alt="drawing" width="500"/>
+
+Lo anterior permite que cada vez que se vaya a iniciar un test se ponga primero las posiciones en `undefined`, posteriormente se carga la información de Mockaroo y por último del conjunto de datos obtenido se elige una posición aleatoria que se mantendrá a lo largo del test para mantener la consistencia de los datos (estén relacionados entre ellos), como se ve en la siguiente imagen
+
+
 
 
 ## Estrategias Pool de Datos
