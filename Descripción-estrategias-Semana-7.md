@@ -108,4 +108,4 @@ Y las APIs creadas son:
 <img src="https://github.com/user-attachments/assets/616d3462-8a97-4eba-9dbc-b21ed57fd8af" alt="drawing" width="600"/>
 
 ### Aleatorio
-La estrategia aleatoria se basa en generar datos que no tienen ninguna relación entre sí (e.g. Nombre: Andres, País: Colombia, Ciudad: París). En nuestra estrategia utilizamos faker para los escenarios que utilizan esta estrategia.
+La estrategia aleatoria se basa en generar datos que no tienen ninguna relación entre sí (e.g. Nombre: Andres, País: Colombia, Ciudad: París). En nuestra implementación utilizamos faker para la aplicación de esta estrategia.
