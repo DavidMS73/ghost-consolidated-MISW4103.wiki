@@ -5,7 +5,11 @@ Para la ejecución de las pruebas nos apoyamos de diversas librerías con el fin
 ## Aclaración del funcionamiento
 Antes de dar explicación a cada una de las estrategias, nos gustaría abordar el tema de la implementación para que no se generen confusiones y se entienda todo el proceso. 
 
-En diversos escenarios, encontrarás que están definidos como `Scenario Outline` y en la parte inferior los `Examples`. Sin embargo, es de aclarar que estos examples no ponen explícitamente la variable definida en el ejemplo (es decir no son a-priori), sino que su finalidad es ejecutar una función según la estrategia. Para mayor claridad se presenta el siguiente caso de EPO01 - Create a post with title and description to be published later.
+En algunos casos encontrarás `Scenario`, los cuales corresponde a estrategia a priori, como se evidencia a continuación
+
+<img src="https://github.com/user-attachments/assets/96ebc0c1-804e-4afa-85f9-92fe19a4f9c9" alt="drawing" width="600"/>
+
+En otros diversos escenarios (mayoría), encontrarás que están definidos como `Scenario Outline` y en la parte inferior los `Examples`. Sin embargo, es de aclarar que estos examples no ponen explícitamente la variable definida en el ejemplo (es decir no son a-priori), sino que su finalidad es ejecutar una función según la estrategia. Para mayor claridad se presenta el siguiente caso de EPO01 - Create a post with title and description to be published later.
 
 <img src="https://github.com/user-attachments/assets/2730aa3a-ba79-45d5-aac2-d34b9c6cfc90" alt="drawing" width="700"/>
 
@@ -88,7 +92,7 @@ La carga de esta información viene directamente de Faker, cada vez que se llame
 ## Estrategias Pool de Datos
 
 ### Pool de datos a priori
-La estrategia de pool de datos a priori se basa en usar un conjunto de datos ya predefinido y conocido para los escenarios. En nuestro proyecto de pruebas esta estrategia se implementa usando datos específicos que se encuentran en el archivo `a_priori.json` (ghost-consolidated-MISW4103/DataValidation/Puppeteer-Cucumber/data_pools/a_priori.json). En este archivo se encuentran datos específicos y controlados para los escenarios que se usan para validar diversas funcionalidades del sistema de manera predecible.
+La estrategia de pool de datos a priori se basa en usar un conjunto de datos ya predefinido y conocido para los escenarios. En nuestro proyecto de pruebas esta estrategia se implementa usando datos específicos que se encuentran en el archivo `a_priori.json` (ghost-consolidated-MISW4103/DataValidation/Puppeteer-Cucumber/data_pools/a_priori.json). En este archivo se encuentran datos específicos y controlados para los escenarios que se usan para validar diversas funcionalidades del sistema de manera predecible. También, en algunos casos encontrarás estos datos directamente quemados en el Scenario.
 
 ### Pool de datos (pseudo) aleatorio dinámico
 La estrategia de pool de datos pseudo-aleatorio dinámico se basa en crear un conjunto de datos pseudo-aleatorio que tienen una relación entre sí, e.g. un nombre, apellido y correo que al generarlos existe una relación entre los 3 (Andres, Donoso, andres.donoso@correo.com). En nuestro proyecto, creamos unos esquemas en Mockaroo que contienen la estructura de los objetos utilizados en los escenarios (e.g. Post, Tag, User, etc.). Luego hacemos una conexión al API de Mockaroo para poder generar los datos y utilizarlos en los escenarios que utilicen esta estrategia.
