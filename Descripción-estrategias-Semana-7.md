@@ -91,6 +91,7 @@ La carga de esta información viene directamente de Faker, cada vez que se llame
 La estrategia de pool de datos a priori se basa en usar un conjunto de datos ya predefinido y conocido para los escenarios. En nuestro proyecto de pruebas esta estrategia se implementa usando datos específicos que se encuentran en el archivo `a_priori.json` (ghost-consolidated-MISW4103/DataValidation/Puppeteer-Cucumber/data_pools/a_priori.json). En este archivo se encuentran datos específicos y controlados para los escenarios que se usan para validar diversas funcionalidades del sistema de manera predecible.
 
 ### Pool de datos (pseudo) aleatorio dinámico
-Poner que se debe descomentar la función de mockaroo
+La estrategia de pool de datos pseudo-aleatorio dinámico se basa en crear un conjunto de datos pseudo-aleatorio que tienen una relación entre sí, e.g. un nombre, apellido y correo que al generarlos existe una relación entre los 3 (Andres, Donoso, andres.donoso@correo.com). En nuestro proyecto, creamos unos esquemas en Mockaroo que contienen la estructura de los objetos utilizados en los escenarios (e.g. Post, Tag, User, etc.). Luego hacemos una conexión al API de Mockaroo para poder generar los datos y utilizarlos en los escenarios que utilicen esta estrategia.
 
 ### Aleatorio
+La estrategia aleatoria se basa en generar datos que no tienen ninguna relación entre sí (e.g. Nombre: Andres, País: Colombia, Ciudad: París). En nuestra estrategia utilizamos faker para los escenarios que utilizan esta estrategia.
