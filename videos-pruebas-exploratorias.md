@@ -6,3 +6,9 @@
 * [ET16_1](ET16_1)
 * [ET17_1](ET17_1)
 * [ET18_1](ET18_1)
+
+# Edicion de posts
+* aqui van los links a los videos
+
+# Creacion de posts
+* aqui van los links a los videos
