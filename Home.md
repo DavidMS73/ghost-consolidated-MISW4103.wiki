@@ -1,3 +1,8 @@
+# Semana 8
+[Videos pruebas exploratorias](videos-pruebas-exploratorias)
+
+
+
 # Semana 7
 [Descripción estrategias](Descripci%C3%B3n-estrategias-Semana-7)
 
