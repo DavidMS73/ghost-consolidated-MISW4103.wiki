@@ -1,1 +1,2 @@
-[Tags: ET12_1](videos-pruebas-exploratorias/ET12_1)
+# Tags
+* [ET12_1](ET12_1)
