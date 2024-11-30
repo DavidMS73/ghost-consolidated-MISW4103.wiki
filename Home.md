@@ -9,6 +9,8 @@
 
 [Ghost dominio](Ghost-dominio)
 
+[Retro DAKI](retro-daki)
+
 
 # Semana 7
 [Descripción estrategias](Descripci%C3%B3n-estrategias-Semana-7)
