@@ -7,6 +7,9 @@
 
 [Inventario pruebas exploratorias Semana 8](https://docs.google.com/spreadsheets/d/1Mrd_VcbxSKq8pHppNGeabOQP5YmMHJHiqts2rYa951s/edit?usp=sharing)
 
+[Ghost dominio](Ghost-dominio)
+
+
 # Semana 7
 [Descripción estrategias](Descripci%C3%B3n-estrategias-Semana-7)
 
