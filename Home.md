@@ -1,6 +1,7 @@
 # Semana 8
 [Videos pruebas exploratorias](videos-pruebas-exploratorias)
 
+[Incidencias](https://github.com/DavidMS73/ghost-consolidated-MISW4103/issues) - Identificadas con VF
 
 
 # Semana 7
