@@ -5,6 +5,7 @@
 
 [Nuevos escenarios E2E](https://docs.google.com/spreadsheets/d/1AFROSoq_T1n5AiUdBT74QbDFyd_VPfsxFsHIyjm8p0M/edit?usp=sharing) - aplicar en la columna de Semana el filtro de "Semana 8"
 
+[Inventario pruebas exploratorias Semana 8](https://docs.google.com/spreadsheets/d/1Mrd_VcbxSKq8pHppNGeabOQP5YmMHJHiqts2rYa951s/edit?usp=sharing)
 
 # Semana 7
 [Descripción estrategias](Descripci%C3%B3n-estrategias-Semana-7)
