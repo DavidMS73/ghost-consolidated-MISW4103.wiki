@@ -3,6 +3,8 @@
 
 [Incidencias](https://github.com/DavidMS73/ghost-consolidated-MISW4103/issues) - Identificadas con VF
 
+[Nuevos escenarios E2E](https://docs.google.com/spreadsheets/d/1AFROSoq_T1n5AiUdBT74QbDFyd_VPfsxFsHIyjm8p0M/edit?usp=sharing) - aplicar en la columna de Semana el filtro de "Semana 8"
+
 
 # Semana 7
 [Descripción estrategias](Descripci%C3%B3n-estrategias-Semana-7)
