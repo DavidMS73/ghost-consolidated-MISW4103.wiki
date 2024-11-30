@@ -2,6 +2,10 @@
 
 ![image](https://github.com/user-attachments/assets/efe02707-a07d-4d99-8d3d-66f69c1d6177)
 
+## Link a Mural
+
+https://app.mural.co/t/uniandes7353/m/uniandes7353/1732933397335/5cc23de1ca99ad4a2918f6787243ab8d03e2af91
+
 # Reflexiones
 
 | Dimensión | Reflexión                                                                                                           |
