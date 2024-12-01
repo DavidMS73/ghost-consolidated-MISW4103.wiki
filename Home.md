@@ -11,6 +11,7 @@
 
 [Retro DAKI](retro-daki)
 
+[Estrategia de pruebas](https://docs.google.com/document/d/14AT7jBSWpdr_1b3pnUOPwlNTJ1Ovxxi7/edit?usp=sharing&ouid=106900033724368182641&rtpof=true&sd=true)
 
 # Semana 7
 [Descripción estrategias](Descripci%C3%B3n-estrategias-Semana-7)
