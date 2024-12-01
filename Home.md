@@ -13,6 +13,8 @@
 
 [Estrategia de pruebas](https://docs.google.com/document/d/14AT7jBSWpdr_1b3pnUOPwlNTJ1Ovxxi7/edit?usp=sharing&ouid=106900033724368182641&rtpof=true&sd=true)
 
+[Video presentación final semana 8](https://www.youtube.com/watch?v=S8d-GhQ-GRw)
+
 [Presentación final](https://docs.google.com/presentation/d/1_zIU9v_rcJG0WtIz_jw9HrBrNcoAJLJ3P8Y9g5qUTmk/edit?usp=sharing)
 
 # Semana 7
